@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tournament Bracket Generator</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <div class="app-header">
+        <div class="header-content">
+          <h1>Tournament Bracket Generator</h1>
+          <p class="subtitle">Build your bracket, lock in winners, and crown a champion.</p>
+        </div>
+        <button id="editBtn" class="edit-btn" style="display: none;">Edit Bracket</button>
+      </div>
+
+      <section id="controls" class="controls">
+        <label for="format">Bracket Format</label>
+        <select id="format">
+          <option value="single">Single Elimination</option>
+          <option value="double">Double Elimination</option>
+        </select>
+
+        <label for="participants">Teams / Players (one per line)</label>
+        <textarea
+          id="participants"
+          rows="10"
+          placeholder="Team A&#10;Team B&#10;Team C"
+        ></textarea>
+
+        <button id="generate">Generate Bracket</button>
+        <p class="note">Teams/players are randomized before being placed into the bracket.</p>
+      </section>
+
+      <p id="message" class="message"></p>
+
+      <section id="bracketRoot" class="bracket-root"></section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
